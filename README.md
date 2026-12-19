@@ -136,3 +136,11 @@ naming/license release. Any local build, self-test and replay checks performed
 for this release are documented in `RELEASE_VALIDATION.md`, separately from the
 historical measurements. `tools/check_release_replay.py` repeats the six saved
 small-instance cases without overwriting their recorded outputs.
+
+## Satellite Uplink Benchmarks & Simulations (IEEE TVT)
+
+Additional parallel benchmark source code, recorded scaling logs, and CCSDS LEO
+pass-window link simulations accompanying *Bandwidth-Efficient Post-Quantum Key
+Provisioning for Satellite Uplinks via Polar Lattices* are published under
+[`satellite_tvt_benchmarks/`](satellite_tvt_benchmarks/README.md). The original
+release files and `SHA256SUMS.txt` remain unmodified.
